@@ -1,0 +1,6 @@
+{
+  "name": "Community Scam Reporting Dashboard",
+  "description": "A full-stack dashboard to report, track, visualize, and analyze community scam reports with interactive maps and charts.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
